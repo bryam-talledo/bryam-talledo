@@ -1,9 +1,9 @@
-# Revisa el README cada tres horas. Solo hace un commit si algo cambió.
+# Revisa el README una vez al día. Solo hace un commit si algo cambió.
 name: Actualizar README
 
 on:
   schedule:
-    - cron: "23 */3 * * *" # GitHub puede retrasarlo varias horas
+    - cron: "17 23 * * *" # 6:17 p. m. en Perú; GitHub puede retrasarlo varias horas
   workflow_dispatch:
   push:
     branches: [main]
